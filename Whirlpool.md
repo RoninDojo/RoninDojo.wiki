@@ -1,11 +1,24 @@
 How to start Whirlpool
 
-1. After downloading from Ronin UI
+1. Install Whirlpool via Ronin UI 
 
-2. Switch to your Main Device 
+2. Paste Pairing Payload from your Mobile Device
 
-3. Head to Samourai Wallet Whirlpool Repo [Release page](https://github.com/Samourai-Wallet/whirlpool-gui/releases/)
-4. Download the appropriate download file 
+   a. Hit the 3 dots top right
+
+   b. Settings -> Transactions
+
+   c. Select Pair to Whirlpool GUI and copy the payload and send to your main computer
+
+   d. Paste this payload into the command line when prompted. _Use Ctrl+Shift+V_ 
+
+   e. Copy the APIkey when prompted. You will need it. 
+
+3. Restart Whirlpool from Ronin Menu
+4. Switch to your Main Device 
+
+5. Head to Samourai Wallet Whirlpool Repo [Release page](https://github.com/Samourai-Wallet/whirlpool-gui/releases/)
+6. Download the appropriate download file 
    
    a. For Linux based machines you can do the following from terminal:
 
@@ -15,28 +28,14 @@ How to start Whirlpool
    
    d. ```./whirlpool-gui.0.9.1.AppImage```
 
-5. Select 'Connect to remote CLI' 
-6. In the first block insert the following with your Ronin Device's IP:
+7. Select 'Connect to remote CLI' 
+8. In the first block insert the following with your Ronin Device's IP:
  
    a. ```http://192.168.X.XXX```
 
-7. Keep the Port 8899 and Leave the ApiKey blank
-8. Click 'Connect'
-9. Paste Pairing Payload from your Mobile Device
-
-   a. Hit the 3 dots top right
-
-   b. Settings -> Transactions
-
-   c. Select Pair to Whirlpool GUI and copy the payload and send to your main computer
-
-   d. Paste this payload into your Whirlpool GUI
-
-10. After the Pairing is complete the CLI will restart and prompt you to restart the CLI
-   
-    a. Back in Ronin UI simply go to the Whirlpool Menu and select Restart Whirlpool
-
-11. Back in GUI, select retry and once it connects, Enter your Samourai Wallet passphrase
+9. Keep the Port 8899 and paste your API pairing key from your RoninDojo (use Ctl+V)
+10. Click 'Connect'
+11. Enter your Samourai Wallet passphrase
 12. You all set and ready to mix!
 
 See the FAQ on more information how to use Whirlpool and Post mix tools! [Samourai Wallet FAQ Wiki](https://github.com/PuraVlda/samourai-wallet-android/wiki/FAQ.md)
