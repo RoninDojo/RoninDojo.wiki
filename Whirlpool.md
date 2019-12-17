@@ -12,9 +12,8 @@ How to start Whirlpool
 
    d. Paste this payload into the command line when prompted. _Use Ctrl+Shift+V_ 
 
-   e. Copy the APIkey when prompted. You will need it. 
+3. Copy the APIkey when prompted. You will need it. 
 
-3. Restart Whirlpool from Ronin Menu
 4. Switch to your Main Device 
 
 5. Head to Samourai Wallet Whirlpool Repo [Release page](https://github.com/Samourai-Wallet/whirlpool-gui/releases/)
