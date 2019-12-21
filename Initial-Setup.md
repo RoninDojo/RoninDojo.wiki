@@ -1,7 +1,7 @@
 # Initial Setup for RoninDojo
 
 ### Initial Setup of Manjaro-ARM
-_INSERT VIDEO_
+[Flashing OS onto SD card video](https://www.youtube.com/watch?v=0mvv7Va3_hg)
 
 Some quick steps to get started:
 
@@ -13,7 +13,7 @@ Some quick steps to get started:
   6. Reboot ```sudo reboot``` 
 
 ### Setting up system and pulling RoninDojo repository
-_INSERT VIDEO_
+[Set up video](https://www.youtube.com/watch?v=5RZMWVJcSxY)
 
 Complete the following steps:
 
