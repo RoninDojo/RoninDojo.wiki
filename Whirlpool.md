@@ -1,4 +1,4 @@
-How to start Whirlpool
+# How to start Whirlpool
 
 1. Install Whirlpool via Ronin UI 
 
