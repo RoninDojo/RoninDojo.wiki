@@ -41,3 +41,9 @@ PM8TJgV7iwMBnEUEQemstA74aXas17M5uF4JvN1Q36SknCqSxgs6VHMb6ftGcKh2Xrb6kppJvzjSqDtw
 PM8TJWkMch3cu3DREnp7EApskKVAHusNMYhfWBQ3b63V2GVVgZeLWJrDJPBAfX5MwtBjhDdHReJ3WwubGoqiP3cBFS78WVdeRuuFPVrJKEUSKfg2wcWQ
 
 [![BIP47 payment code](http://api.qrserver.com/v1/create-qr-code/?color=000000&bgcolor=FFFFFF&data=PPM8TJWkMch3cu3DREnp7EApskKVAHusNMYhfWBQ3b63V2GVVgZeLWJrDJPBAfX5MwtBjhDdHReJ3WwubGoqiP3cBFS78WVdeRuuFPVrJKEUSKfg2wcWQ&qzone=1&margin=0&size=200x200&ecc=L)](https://paynym.is/+smallsunset0CC)
+
+### PayNym Crazyk031
+
++holyrain761 PM8TJgPYTHViMzPLUx9mR5ndvC5b4YTAVvxJQgbpZ4z7FipKxZJjf8TXduADQebuw7TsG9twBS5h6J8JcVSrNvmNZXfAC7G95Lpa9ngkk6ZAe94fLCPT
+
+[![BIP47 payment code](http://api.qrserver.com/v1/create-qr-code/?color=000000&bgcolor=FFFFFF&data=PM8TJgPYTHViMzPLUx9mR5ndvC5b4YTAVvxJQgbpZ4z7FipKxZJjf8TXduADQebuw7TsG9twBS5h6J8JcVSrNvmNZXfAC7G95Lpa9ngkk6ZAe94fLCPT&qzone=1&margin=0&size=200x200&ecc=L)](https://paynym.is/+holyrain761)
