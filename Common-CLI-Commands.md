@@ -10,14 +10,6 @@ Go back: `CTRL+C`
 
 Show the files/directories for a user: `ls`
 
-Delete a file/folder `sudo rm -rf ~/"file or folder path"` 
-
-*Example*
-
-If you need to remove Ronin to pull the repo again, such as changing branch:
-
-`sudo rm -rf ~/RoninDojo`
-
 **Docker:**
 
 Show files/directories in the docker container: `sudo docker container ls`
@@ -69,6 +61,12 @@ Start Docker: `sudo systemctl start docker` or `sudo systemctl enable docker`
 Remove file: `sudo rm -r ~/"file"`
 
 Remove file by force: `sudo rm -rf ~/"file"`
+
+*Example*
+
+If you need to remove Ronin to pull the repo again, such as changing branch:
+
+`sudo rm -rf ~/RoninDojo`
 
 **Git**
 
