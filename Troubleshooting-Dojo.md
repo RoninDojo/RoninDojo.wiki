@@ -30,15 +30,29 @@ Tor has been 100% bootstrapped and ready to go, `Have tried resolving  or connec
 
 ### api
 
+From Dojo documentation:
+
+> API (/account): web server providing a REST API and web sockets used by Samourai Wallet and Sentinel.
+
 api will display the pubkeys that are being tracked via `multiaddr` & `unspent`, it will also display when a new block is mined. No screenshot as the pubkeys displayed are those of your HD public addresses. **If someone has access to these they can see your entire HD wallet balance & transactions!**
 
 ### tracker 
+
+From Dojo documentation:
+
+> Tracker (/tracker): process listening to the bitcoind node and indexing transactions of interest.
 
 ![Tracker logs](https://github.com/RoninDojo/RoninDojo/blob/master/Images/Tracker%20logs.jpg)
 
 This will show your Dojo processing active mempool transactions & validating blocks mined
 
 ### pushtx
+
+From Dojo documentation:
+
+> A simple server that relays transactions from the wallet to the full node.
+> 
+> PushTx (/pushtx): web server providing a REST API used to push transactions on the Bitcoin P2P network.
 
 This will display the transactions pushed from your wallet & their amount in BTC
 
