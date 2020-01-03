@@ -7,9 +7,9 @@ We will be updating this as more questions and concerns come up.
 
 # Table of Contents
 1. [Hardware](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
-2. [Install Guide-Quick](https://github.com/RoninDojo/RoninDojo/wiki/Initial-Setup#initial-setup-for-ronindojo)
-3. [Dojo Guide](https://github.com/RoninDojo/RoninDojo/wiki/Dojo#dojo-installation-and-commands)
-4. [Whirlpool Guide](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
+2. [Preparation](https://github.com/RoninDojo/RoninDojo/wiki/Initial-Setup#initial-setup-for-ronindojo)
+3. [Installation](https://github.com/RoninDojo/RoninDojo/wiki/Dojo#dojo-installation-and-commands)
+4. [Whirlpool](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
 
 ### Extras
 - [Manjaro-ARM Detailed Walkthrough](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed)
