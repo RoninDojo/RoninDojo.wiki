@@ -1,7 +1,6 @@
-# Welcome to the RoninDojo Wiki!
-### This should help answer any questions you may have while using RoninDojo
+# Welcome to the RoninDojo Wiki
 
-Please do not hesitate to reach out to the community
+Please do not hesitate to reach out to the community!
 
 # Table of Contents
 1. [Hardware](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
