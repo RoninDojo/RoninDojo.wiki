@@ -3,8 +3,6 @@
 
 If you have questions or run into issues please let us know.
 
-We will be updating this as more questions and concerns come up.
-
 # Table of Contents
 1. [Hardware](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
 2. [Preparation](https://github.com/RoninDojo/RoninDojo/wiki/Initial-Setup#initial-setup-for-ronindojo)
