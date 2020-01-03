@@ -1,7 +1,7 @@
-# Welcome to the RoninDojo wiki!
-### This should help answer any questions you may have on using RoninDojo
+# Welcome to the RoninDojo Wiki!
+### This should help answer any questions you may have while using RoninDojo
 
-If you have questions or run into issues please let us know.
+Please do not hesitate to reach out to the community
 
 # Table of Contents
 1. [Hardware](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
@@ -10,11 +10,16 @@ If you have questions or run into issues please let us know.
 4. [Whirlpool](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
 
 ### Extras
-- [Ronin Chatroom](https://t.me/RoninDojoUI)
 - [Manjaro-ARM Detailed Walkthrough](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed)
 - [Commonly Used CLI Commands](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands)
 - [Existing Dojo IBD Transfer](https://github.com/RoninDojo/RoninDojo/wiki/Existing-Dojo-IBD-Transfer) 
 - [Troubleshooting Dojo](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-Dojo) 
+
+### Telegram Chatrooms
+- [Ronin Chatroom](https://t.me/RoninDojoUI)
+- [Samourai Wallet](https://t.me/SamouraiWallet)
+- [Dojo](https://t.me/samourai_dojo)
+- [Whirlpool](https://t.me/whirlpool_trollbox)
 
 ## Support
 
