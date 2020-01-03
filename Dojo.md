@@ -48,4 +48,4 @@ If you notice you are having connection issues checking this log can help you fi
 
 
 ### Trouble Shooting Dojo
-_INSERT VIDEO_
+https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-Dojo
