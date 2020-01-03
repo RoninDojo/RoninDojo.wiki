@@ -1,5 +1,5 @@
-# Dojo Installation and Commands
-### Installing Dojo
+# Installation and Commands
+### Setup System, Install Dojo, and Install Whirlpool
 [Youtube Tutorial](https://www.youtube.com/watch?v=sKN9ScfwI-g)
 
 ### Using Dojo Menu
