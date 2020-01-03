@@ -8,7 +8,7 @@ If your new to CL you might be thinking what the hell am I looking at or looking
 
 ### bitcoind
 
-![Bitcoind logs](https://github.com/RoninDojo/RoninDojo/blob/master/Images/Bitcoind%20logs.jpg)
+![Bitcoind logs](https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Bitcoind%20logs.jpg)
 
 This showes the blocks mined.
 
@@ -18,13 +18,13 @@ This showes the blocks mined.
 
 ### db 
 
-![DB logs](https://github.com/RoninDojo/RoninDojo/blob/master/Images/DB%20logs.jpg)
+![DB logs](https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/DB%20logs.jpg)
 
 `This connection closed normally without authentication` can be disregard as this is normal. 
 
 ### tor
 
-![Tor logs](https://github.com/RoninDojo/RoninDojo/blob/master/Images/Tor%20logs.jpg)
+![Tor logs](https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Tor%20logs.jpg)
 
 Tor has been 100% bootstrapped and ready to go, `Have tried resolving  or connecting to address '[scrubbed]' at 3 different places. Giving up.` is totally normal and just means tor is looking for a connection
 
@@ -42,7 +42,7 @@ From Dojo documentation:
 
 > Tracker (/tracker): process listening to the bitcoind node and indexing transactions of interest.
 
-![Tracker logs](https://github.com/RoninDojo/RoninDojo/blob/master/Images/Tracker%20logs.jpg)
+![Tracker logs](https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Tracker%20logs.jpg)
 
 This will show your Dojo processing active mempool transactions & validating blocks mined
 
