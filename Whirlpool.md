@@ -21,16 +21,16 @@
    
    a. For Linux based machines you can do the following from terminal:
 
-   b. ```wget https://github.com/Samourai-Wallet/whirlpool-gui/releases/download/0.9.1/whirlpool-gui.0.9.1.AppImage```
+   b. ```wget https://github.com/Samourai-Wallet/whirlpool-gui/releases/download/0.10.0/whirlpool-gui.0.10.0.AppImage```
    
-   c. ```chmod +x whirlpool-gui.0.9.1.AppImage```
+   c. ```chmod +x whirlpool-gui.0.10.0.AppImage```
    
-   d. ```./whirlpool-gui.0.9.1.AppImage```
+   d. ```./whirlpool-gui.0.10.0.AppImage```
 
 7. Select 'Connect to remote CLI' 
 8. In the first block insert the following with your Ronin Device's IP:
  
-   a. ```http://192.168.X.XXX```
+   a. ```https://192.168.X.XXX```
 
 9. Keep the Port 8899 and paste your API pairing key from your RoninDojo (use Ctl+V)
 10. Click 'Connect'
