@@ -2,6 +2,8 @@
 ### Setup System, Install Dojo, and Install Whirlpool
 [Youtube Tutorial](https://www.youtube.com/watch?v=sKN9ScfwI-g)
 
+After setting up the system, you will be able to type `ronin` into the terminal at any time to enter the menu.
+
 ### Using Dojo Menu
 #### Start Dojo
 [Youtube Tutorial](https://www.youtube.com/watch?v=AkTj9h7IuDY)
