@@ -1,15 +1,16 @@
 # Manjaro Minimal Installation
 
-Download and verify using gpg. If you are unsure about verifying, please watch this [playlist](https://www.youtube.com/playlist?list=PLmoQ11MXEmajkNPMvmc8OEeZ0zxOKbGRa).
-
 [Manjaro Minimal Installation
-Video guide](https://youtube.com/watch?v=ozAWczLqsB4) 
+Video Guide](https://youtube.com/watch?v=ozAWczLqsB4)
 
 [Manjaro Minimal Raspberry Pi 4](https://manjaro.org/download/arm/raspberry-pi-4/arm8-raspberry-pi-4-minimal/)
 
 [Manjaro Minimal Odroid N2](http://167.71.58.234/osimages/)
 
 ## Flash OS Image on SD Card
+[Flashing OS onto SD Card Video](https://www.youtube.com/watch?v=0mvv7Va3_hg)
+
+* Download and verify using gpg. If you are unsure about verifying, please watch this [video](https://www.youtube.com/watch?v=bIfVwZU9eWQ) or [playlist](https://www.youtube.com/playlist?list=PLmoQ11MXEmajkNPMvmc8OEeZ0zxOKbGRa).
 
 * Once you have the image on your computer, you need to flash it on an SD card. If you are not familiar with this, here are the steps you have to follow:
 
@@ -22,7 +23,9 @@ Video guide](https://youtube.com/watch?v=ozAWczLqsB4)
 
   * Finally click on **“Flash!”** to start the SD card flashing. After a few minutes, the SD card is ready. You can eject it.
 
-## Manjaro Installation and Configuration
+## Configure & Finalize Manjaro Minimal
+
+[Manjaro Minimal Configuration Example Video](https://youtu.be/nFLhs04_IRg)
 
 * Insert the now "flashed" SD card into your device, make sure the SSD is plugged and, and power on the device.
 
@@ -81,6 +84,7 @@ An ethernet connection is really the best way to get Internet access.
 *In progress*
 
 ### Using SSH
+[SSH Usage Video Example](https://www.youtube.com/watch?v=nZr17sLp5Ks)
 
 **SSH is a must-have on a minimal system**
 
@@ -88,7 +92,7 @@ If your not running a Linux distro. To access terminal, so you can SSH into your
 
 ### Windows
 
--  Ubuntu [Windows Store](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6#activetab=pivot:overviewtab) 
+-  Ubuntu [Windows Store](https://www.microsoft.com/en-us/p/ubuntu/9nblggh4msv6#activetab=pivot:overviewtab) -  [(video)](https://www.youtube.com/watch?v=u5X3sbFJ9R8) 
 
 -  Putty [Putty.org](https://putty.org/) 
 
