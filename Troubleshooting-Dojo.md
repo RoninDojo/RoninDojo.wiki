@@ -77,12 +77,12 @@ Please don't be afraid to reach out to the community with your issues!
 
 These issues are not typical for Ronin users as this is all done via scripts, but very common with manual Dojo installs. 
 
-1. After the first run of `dojo.sh install` the MySQL configs **can not** be modified. This will result in permission issues & the only solution is to completely remove and reinstall Dojo. 
+1. After the first run of `dojo.sh install` the MySQL configs **should not** be modified. This can result in permission issues & the only solution(if you can't remember  original password) is to completely remove and reinstall Dojo. 
 - A sign that this has happened is getting a "Bad Request" when checking the Api & pushtx tabs in the Dojo maintenance tool. 
 
 2. You need to know what are the different types of `.config` files for Dojo to know which one needs to be modified to make changes. 
 - `.conf` is the config file your Dojo is working off of
-- `.conf.tpl` is the temporary config file that's in Dojo that gets overwritten during initial install. 
+- `.conf.tpl` is the temporary config file that's in Dojo that gets used to setup the initial install. 
 - `.conf.save` is the config that is stored after an update to Dojo has been done to make a copy of the previous settings, just in case! 
 
 3. With Dojo installed to use an external `bitcoind` you can run into network issues. Usual causes are:
