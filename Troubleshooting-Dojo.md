@@ -61,4 +61,31 @@ This will display the transactions pushed from your wallet & their amount in BTC
 
 This will show blocks mined
 
+## Using Error Logs
 
+The RoninUI has the option to show the error logs from within UI menu, you can also pull them via CL. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. Checking the error logs is the first step in troubleshooting your Dojo!
+
+**Note:** Within the RoninUI some error logs will kick you back to menu if their is **no** error.
+
+Please don't be afraid to reach out to the community with your issues! 
+
+[Ronin Chatroom](https://t.me/RoninDojoUI)
+
+[Dojo Chatroom](https://t.me/samourai_dojo)
+
+## Additional Issues
+
+These issues are not typical for Ronin users as this is all done via scripts, but very common with manual Dojo installs. 
+
+1. After the first run of `dojo.sh install` the MySQL configs **can not** be modified. This will result in permission issues & the only solution is to completely remove and reinstall Dojo. 
+- A sign that this has happened is getting a "Bad Request" when checking the Api & pushtx tabs in the Dojo maintenance tool. 
+
+2. You need to know what are the different types of `.config` files for Dojo to know which one needs to be modified to make changes. 
+- `.conf` is the config file your Dojo is working off of
+- `.conf.tpl` is the temporary config file that's in Dojo that gets overwritten during initial install. 
+- `.conf.save` is the config that is stored after an update to Dojo has been done to make a copy of the previous settings, just in case! 
+
+3. With Dojo installed to use an external `bitcoind` you can run into network issues. Usual causes are:
+-  A firewall blocking a port used by `bitcoind`
+- An incorrect configuration (in `bitcoin.conf` or in `docker-nodejs.conf`)
+- Running into difficulty to determine the correct IP addresses to be used in `bitcoin.conf`
