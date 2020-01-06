@@ -80,6 +80,8 @@ Switches to development branch: `git checkout development`
 
 Launch file explorer: `sudo nano`
 
+Then `CTRL+R` + `CTRL+T` this will bring you to the `home` directory from there you can explore and edit the files & directories of the system
+
 # Dojo
  
 ### Usage: `sudo ./dojo.sh  "command"  "module" "options"`
