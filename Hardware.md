@@ -40,7 +40,7 @@ A model with 4gb RAM is required to run all of the features of the Ronin Dojo st
 ### External SSD
 
 * VectoTech Rapid 1TB External SSD-$129 [Amazon Affiliate Link](https://amzn.to/2PiFz13)
-* Samsung T5 Portable SSD 1TB-$184.99 [Amazon Affiliate Link](https://amzn.to/2Lrm7hm)
+* Samsung T5 Portable SSD 1TB-$167.81 [Amazon Affiliate Link](https://amzn.to/2Lrm7hm)
 
 ### Internal SSD
 * Samsung 860 QVO 1TB SSD-$109 [Amazon Affiliate Link](https://amzn.to/2OW8tot)
