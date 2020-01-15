@@ -95,7 +95,7 @@ Need a general idea of build quality and price? Which Tier suits you wants and n
 * Cryptocloak Samourai Dojo Shell-[$60+](https://thecryptocloak.com/product/samourai/)
 
 ### Tier 4
-**Geekworm Dojo-$314.55**
+**Geekworm Dojo-$319.55**
 
 * LABISTS Raspberry Pi 4 4gb Complete Starter Kit-$99.99 [Amazon Affiliate Link](https://amzn.to/2DPNkpX)
 
@@ -105,6 +105,6 @@ Need a general idea of build quality and price? Which Tier suits you wants and n
 
 * Geekworm X735 Power Management with Safe Shutdown Auto Cooling Expansion Board-$29.89 [Amazon Affiliate Link](https://amzn.to/2LvPGhR)
 
-* Geekworm mSATA SSD Expansion Board X855 USB3.0 Shield-$27.89 [Amazon Affiliate Link](https://amzn.to/2s025Um)
+* Geekworm 2.5 inch SATA HDD/SSD Expansion Board X825-$32.89 [Amazon Link](https://www.amazon.com/dp/B07VXF2HJG/ref=cm_sw_r_cp_apa_i_ZG2hEbD4J5VDR)
 
 * Geekworm DC 5V 4A Power Adapter-$17.89 [Amazon Affiliate Link](https://amzn.to/33XvED6)
