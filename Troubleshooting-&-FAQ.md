@@ -1,8 +1,15 @@
-## Installation Issues 
+# Table of Contents
+* [**1. Dojo Installation Issues**]()
+* [**2. Dojo Logs**]()
+* [**3. Dojo Error Logs**]()
+* [**4. Additional Dojo Issues**]()
+
+
+## Dojo Installation Issues 
 
 A common issue that causes a crash of the Dojo container is attempting to install multiple programs at once. It's **highly** suggested to only run `Setup System & Install Dependencies` & `Install Dojo` then you must wait for IBD to finish(~48-72hrs) before proceeding to `Install Whirlpool` & `Install Electrs`
 
-## Log Examples
+## Dojo Log Examples
 
 If your new to CL you might be thinking what the hell am I looking at or looking for?! Let's have a look at what your looking for, below is examples of logs showing everything is running smoothly:
 
