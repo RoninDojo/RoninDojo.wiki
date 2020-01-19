@@ -12,7 +12,7 @@ Please do not hesitate to reach out to the community!
 - [Manjaro-ARM Detailed Walkthrough](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed)
 - [Commonly Used CLI Commands](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands)
 - [Existing Dojo IBD Transfer](https://github.com/RoninDojo/RoninDojo/wiki/Existing-Dojo-IBD-Transfer) 
-- [Troubleshooting Dojo](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-Dojo) 
+- [Troubleshooting & FAQ](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-Dojo) 
 
 ### Telegram Chatrooms
 - [Ronin Chatroom](https://t.me/RoninDojoUI)
