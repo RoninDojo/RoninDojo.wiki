@@ -3,6 +3,7 @@
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-error-logs)
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
+- [**How To Access RoninDojo Menu**]()
 
 ## Dojo Installation Issues 
 
@@ -95,3 +96,7 @@ These issues are not typical for Ronin users as this is all done via scripts, bu
 -  A firewall blocking a port used by `bitcoind`
 - An incorrect configuration (in `bitcoin.conf` or in `docker-nodejs.conf`)
 - Running into difficulty to determine the correct IP addresses to be used in `bitcoin.conf`
+
+## How To Access RoninDojo Menu
+
+After setting up the system, you will be able to type `ronin` into the terminal at any time to enter the menu.
