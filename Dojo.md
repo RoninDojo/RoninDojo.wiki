@@ -9,9 +9,8 @@ Some quick steps to get started:
   3. Let the install run. Plan for ~30 minutes set up time. 
   4. When you have progressed to the Dojo Install, a few things need to be added recorded, and kept. Watch for these prompts!
   5. Once Dojo has finished installing you will see the Dojo Logs appear and make a connection to Tor. Shortly after that your bitcoind should being the Initial Blockchain Download. At this time it is safe to use Ctrl + C to exit these logs and continue with the Whirlpool Install.
-  6. Use your Samourai Wallet to obtain your pairing code. Go to ```Settings``` -> ```Transactions``` -> ```Pair to Whirlpool GUI```.
-  7. Now you will need to wait until bitcoind has finished the Initial Blockchain Download process which can take some time. See [here](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#bitcoind) for info on checking bitcoind logs and progress.
-  8. Congratulations on your new RoninDojo deployment!
+  7. Continue on to [Whirlpool](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool) when ready. 
+  8. Congratulations on your new RoninDojo deployment! You will need to wait until bitcoind has finished the Initial Blockchain Download before using most features. This process which can take some time. See [here](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#bitcoind) for more info on checking bitcoind logs and progress.
 
 ### Using Dojo Menu
 #### Start Dojo
