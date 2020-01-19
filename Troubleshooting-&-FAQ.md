@@ -1,9 +1,8 @@
 # Table of Contents
-* [**1. Dojo Installation Issues**]()
-* [**2. Dojo Logs**]()
-* [**3. Dojo Error Logs**]()
-* [**4. Additional Dojo Issues**]()
-
+1. [**Dojo Installation Issues**]()
+2. [**Dojo Logs**]()
+3. [**Dojo Error Logs**]()
+4. [**Additional Dojo Issues**]()
 
 ## Dojo Installation Issues 
 
