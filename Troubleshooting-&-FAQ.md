@@ -2,7 +2,7 @@
 - [**Dojo Installation Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-installation-issues)
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-error-logs)
-- [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-issues)
+- [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
 
 ## Dojo Installation Issues 
 
@@ -79,7 +79,7 @@ Please don't be afraid to reach out to the community with your issues!
 
 [Dojo Chatroom](https://t.me/samourai_dojo)
 
-## Additional Issues
+## Additional Dojo Issues
 
 These issues are not typical for Ronin users as this is all done via scripts, but very common with manual Dojo installs. 
 
