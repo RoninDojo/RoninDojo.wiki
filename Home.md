@@ -3,22 +3,22 @@
 Please do not hesitate to reach out to the community!
 
 # Table of Contents
-1. [Hardware](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
-2. [Preparation](https://github.com/RoninDojo/RoninDojo/wiki/Initial-Setup#initial-setup-for-ronindojo)
-3. [Dojo](https://github.com/RoninDojo/RoninDojo/wiki/Dojo#dojo-installation-and-commands)
-4. [Whirlpool](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
+1. [**Hardware**](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
+2. [**Preparation**](https://github.com/RoninDojo/RoninDojo/wiki/Initial-Setup#initial-setup-for-ronindojo)
+3. [**Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Dojo#dojo-installation-and-commands)
+4. [**Whirlpool**](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
 
 ### Extras
-- [Manjaro-ARM Detailed Walkthrough](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed)
-- [Commonly Used CLI Commands](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands)
-- [Existing Dojo IBD Transfer](https://github.com/RoninDojo/RoninDojo/wiki/Existing-Dojo-IBD-Transfer) 
-- [Troubleshooting & FAQ](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) 
+- [**Manjaro-ARM Detailed Walkthrough**](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed)
+- [**Commonly Used CLI Commands**](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands)
+- [**Existing Dojo IBD Transfer**](https://github.com/RoninDojo/RoninDojo/wiki/Existing-Dojo-IBD-Transfer) 
+- [**Troubleshooting & FAQ**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) 
 
 ### Telegram Chatrooms
-- [Ronin Chatroom](https://t.me/RoninDojoUI)
-- [Samourai Wallet](https://t.me/SamouraiWallet)
-- [Dojo](https://t.me/samourai_dojo)
-- [Whirlpool](https://t.me/whirlpool_trollbox)
+- [**Ronin Chatroom**](https://t.me/RoninDojoUI)
+- [**Samourai Wallet**](https://t.me/SamouraiWallet)
+- [**Dojo**](https://t.me/samourai_dojo)
+- [**Whirlpool**](https://t.me/whirlpool_trollbox)
 
 ## Support
 
