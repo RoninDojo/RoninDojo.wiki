@@ -4,7 +4,7 @@ Please do not hesitate to reach out to the community!
 
 # Table of Contents
 1. [**Hardware**](https://github.com/RoninDojo/RoninDojo/wiki/Hardware#hardware)
-2. [**Preparation**](https://github.com/RoninDojo/RoninDojo/wiki/Initial-Setup#initial-setup-for-ronindojo)
+2. [**Preparation**](https://github.com/RoninDojo/RoninDojo/wiki/Preparation)
 3. [**Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Dojo#dojo-installation-and-commands)
 4. [**Whirlpool**](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
 
