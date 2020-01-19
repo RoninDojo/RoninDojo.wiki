@@ -3,7 +3,7 @@
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-error-logs)
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
-- [**How To Access RoninDojo Menu**]()
+- [**How To Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
 
 ## Dojo Installation Issues 
 
