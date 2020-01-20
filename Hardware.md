@@ -112,3 +112,5 @@ Need a general idea of build quality and price? Which Tier suits you wants and n
 ----------------------------------------------------------------------------------------------------------
 
 Continue on to [Preparation](https://github.com/RoninDojo/RoninDojo/wiki/Preparation) once you have obtained your desired hardware.
+
+Need help? Join the [RoninDojo Chatroom](https://t.me/RoninDojoUI).
