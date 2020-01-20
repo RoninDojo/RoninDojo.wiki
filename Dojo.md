@@ -30,5 +30,5 @@ This will display your Dojo Maintenance Tool onion address that you can paste in
 
        - Then enter your Node Admin Password to enter 
 
-### Troubleshooting Dojo
+### Troubleshooting & FAQ
 See [here](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ).
