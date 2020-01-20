@@ -1,7 +1,7 @@
 # Table of Contents
 - [**Using Dojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
-- [**Upgrade Ronin]**(https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-ronin)
-- [**Upgrade Dojo]**(https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
+- [**Upgrade Ronin**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-ronin)
+- [**Upgrade Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
 - [**Using Windows10 with RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-windows10-with-ronindojo)
 - [**Using SSH Remote Login**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#ssh-remote-login)
 - [**Dojo Start/Stop**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
