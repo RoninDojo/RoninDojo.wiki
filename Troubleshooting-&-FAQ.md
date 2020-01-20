@@ -25,7 +25,7 @@ This will display your Dojo Maintenance Tool onion address that you can paste in
 
        - add ```/admin``` to the end off the .onion address
 
-       - Then enter your Node Admin Password to enter 
+       - Then enter your ```Node Admin Password``` to gain access 
 
 ## Dojo Installation Issues 
 
