@@ -1,7 +1,11 @@
-# Manjaro Minimal Installation
+# Detailed Manjaro Minimal Installation
 
 [Manjaro Minimal Installation
 Video Guide](https://youtube.com/watch?v=ozAWczLqsB4)
+
+Windows10 users can see this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) for help.
+
+## Manjaro Minimal Images for Download
 
 [Manjaro Minimal Raspberry Pi 4](https://manjaro.org/download/arm/raspberry-pi-4/arm8-raspberry-pi-4-minimal/)
 
