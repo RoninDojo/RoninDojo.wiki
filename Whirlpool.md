@@ -39,3 +39,8 @@
 10. Enter your Samourai Wallet passphrase. You all set and ready to mix!
 
 See the FAQ on more information how to use Whirlpool and Post mix tools! [Samourai Wallet FAQ Wiki](https://github.com/PuraVlda/samourai-wallet-android/wiki/FAQ.md)
+
+----------------------------------------------------------------------------------------------------------
+Check out the [Troubleshooting & FAQ](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) for more info.
+
+Need help? Join the [RoninDojo Chatroom](https://t.me/RoninDojoUI).
