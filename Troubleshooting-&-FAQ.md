@@ -6,15 +6,21 @@
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-error-logs)
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
-- [**How To Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
+- [**Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
+- [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
+
 
 ## Using Dojo Menu
 
 ### Start Dojo
 [Youtube Tutorial](https://www.youtube.com/watch?v=AkTj9h7IuDY)
 
+Once Dojo is set up and installed, it will autostart when your device is powered on.
+
 ### Stop Dojo
 [Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
+
+Make sure Dojo is stopped before your device turns off, or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo Menu to turn off or restart your device.
 
 ### Dojo Maintenance Tool Onion Address
 [Youtube Tutiorial](https://www.youtube.com/watch?v=yonxT8ptchY)
@@ -92,9 +98,11 @@ This will show blocks mined.
 
 ## Using Error Logs
 
-The RoninUI has the option to show the error logs from within UI menu, you can also pull them via CL. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. Checking the error logs is the first step in troubleshooting your Dojo!
+Checking the error logs is the first step in troubleshooting your Dojo! The RoninDojo Menu has the option to show the error logs from within Menus.
 
-**Note:** Within the RoninUI some error logs will kick you back to menu if their is **no** error.
+**Note:** Within the RoninDojo Menu some error logs will return you menu immediately if their is **not** and error.
+
+You can also pull them via command line. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. 
 
 Please don't be afraid to reach out to the community with your issues! 
 
@@ -122,3 +130,9 @@ These issues are not typical for Ronin users as this is all done via scripts, bu
 ## How To Access RoninDojo Menu
 
 After setting up the system, you will be able to type `ronin` into the terminal at any time to enter the menu.
+
+## Wrong Whirlpool Pairing Key
+
+"I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
+
+Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key.
