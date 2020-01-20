@@ -108,3 +108,7 @@ Need a general idea of build quality and price? Which Tier suits you wants and n
 * Geekworm 2.5 inch SATA HDD/SSD Expansion Board X825-$32.89 [Amazon Link](https://www.amazon.com/dp/B07VXF2HJG/ref=cm_sw_r_cp_apa_i_ZG2hEbD4J5VDR)
 
 * Geekworm DC 5V 4A Power Adapter-$17.89 [Amazon Affiliate Link](https://amzn.to/33XvED6)
+
+----------------------------------------------------------------------------------------------------------
+
+Continue on to [Preparation](https://github.com/RoninDojo/RoninDojo/wiki/Preparation) once you have obtained your desired hardware.
