@@ -1,4 +1,4 @@
-# Manjaro Minimal Installation
+# Manjaro ARM Minimal Installation
 
 [Manjaro Minimal Installation
 Video Guide](https://youtube.com/watch?v=ozAWczLqsB4)
