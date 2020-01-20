@@ -12,23 +12,5 @@ Some quick steps to get started:
   7. Continue on to [Whirlpool](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool) when ready. 
   8. Congratulations on your new RoninDojo deployment! You will need to wait until bitcoind has finished the Initial Blockchain Download before using most features. This process which can take some time. See [here](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#bitcoind) for more info on checking bitcoind logs and progress.
 
-### Using Dojo Menu
-#### Start Dojo
-[Youtube Tutorial](https://www.youtube.com/watch?v=AkTj9h7IuDY)
-
-#### Stop Dojo
-[Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
-
-#### Dojo Onion Address
-[Youtube Tutiorial](https://www.youtube.com/watch?v=yonxT8ptchY)
-
-This will display your Dojo Maintenance Tool onion address that you can paste in a Tor browser.
-   
-   - If you wish to access the Maintenance Tool, copy and paste the v3 onion address into a Tor Browser: 
-
-       - add ```/admin``` to the end off the .onion address
-
-       - Then enter your Node Admin Password to enter 
-
 ### Troubleshooting & FAQ
 See [here](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ).
