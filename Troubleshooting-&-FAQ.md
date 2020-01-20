@@ -1,7 +1,7 @@
 # Table of Contents
 - [**Using Dojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
 - [**Using Windows10 with RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-windows10-with-ronindojo)
-- [**SSH Remote Login**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#ssh-remote-login)
+- [**Using SSH Remote Login**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#ssh-remote-login)
 - [**Start/Stop Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
 - [**Dojo Maintenance Tool**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
 - [**Dojo Installation Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-installation-issues)
