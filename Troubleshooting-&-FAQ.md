@@ -12,6 +12,7 @@
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
 - [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
 - [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronindojo)
+- [**Task Manager**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#task-manager)
 
 
 ## Using Dojo Menu
@@ -160,4 +161,10 @@ Take a look at this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1F
 Here is a [video example](https://www.youtube.com/watch?v=nZr17sLp5Ks&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=6&t=0s) of using SSH to login remotely. This will work from most Terminals.
 
 ## Moving RoninDojo
-Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more. 
+Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more.
+
+## Task Manager
+
+Go to the System Menu and then click Task Manager.
+
+Here is a [video](https://www.youtube.com/watch?v=SstEFRSaAhs) of the Task Manager.
