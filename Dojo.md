@@ -14,3 +14,11 @@ Some quick steps to get started:
 
 ### Troubleshooting & FAQ
 See [here](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ).
+
+----------------------------------------------------------------------------------------------------------
+
+Continue on to [Whirlpool](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool) install.
+
+Check out the [Troubleshooting & FAQ](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) for more info.
+
+Need help? Join the [RoninDojo Chatroom](https://t.me/RoninDojoUI).
