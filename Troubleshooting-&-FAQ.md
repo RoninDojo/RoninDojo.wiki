@@ -8,6 +8,7 @@
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
 - [**Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
+- [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
 
 
 ## Using Dojo Menu
@@ -20,7 +21,7 @@ Once Dojo is set up and installed, it will autostart when your device is powered
 ### Stop Dojo
 [Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
 
-Make sure Dojo is stopped before your device turns off, or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo Menu to turn off or restart your device.
+Make sure Dojo is stopped before your device turns off or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo Menu to turn off or restart your device.
 
 ### Dojo Maintenance Tool Onion Address
 [Youtube Tutiorial](https://www.youtube.com/watch?v=yonxT8ptchY)
@@ -136,3 +137,15 @@ After setting up the system, you will be able to type `ronin` into the terminal 
 "I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
 
 Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key.
+
+## Wipe Drive
+
+Sometimes you can need to delete or format a hard drive for some operations. The most common use case for completely and irrevocably wiping a device will be when the device is going to be given away or sold as this is really important for data protection. There are some commands which can help you to do these operations in Linux.
+
+The following ```dd``` command can overwrite the whole disk with zeros, and is considerably faster than generating gigabytes of random data.
+
+```dd if=/dev/zero of=/dev/sda1 bs=512 count=1````
+
+If you prefer to further complicate the recovering process, you can write over the entire drive with random data using the following command. This command will take much longer than the overwrite using zeros above.
+
+```dd if=/dev/urandom of=/dev/sda1 bs=4096```
