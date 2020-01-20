@@ -11,6 +11,7 @@
 - [**Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
 - [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
+- [**Moving a RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-a-ronindojo)
 
 
 ## Using Dojo Menu
@@ -157,3 +158,6 @@ Take a look at this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1F
 
 ## SSH Remote Login 
 Here is a [video example](https://www.youtube.com/watch?v=nZr17sLp5Ks&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=6&t=0s) of using SSH to login remotely. This will work from most Terminals.
+
+## Moving a RoninDojo
+Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more. 
