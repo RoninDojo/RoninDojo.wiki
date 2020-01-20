@@ -26,7 +26,7 @@ This will display your Dojo Maintenance Tool onion address that you can paste in
    
    - If you wish to access the Maintenance Tool, copy and paste the v3 onion address into a Tor Browser: 
 
-       - add ```/admin ``` to the end off the .onion address
+       - add ```/admin``` to the end off the .onion address
 
        - Then enter your Node Admin Password to enter 
 
