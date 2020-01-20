@@ -100,7 +100,7 @@ This will show blocks mined.
 
 Checking the error logs is the first step in troubleshooting your Dojo! The RoninDojo Menu has the option to show the error logs from within Menus.
 
-**Note:** Within the RoninDojo Menu some error logs will return you menu immediately if their is **not** and error.
+**Note:** Within the RoninDojo Menu, some error logs will return you menu immediately if there are **not** any errors.
 
 You can also pull them via command line. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. 
 
