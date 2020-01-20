@@ -9,7 +9,7 @@ Please do not hesitate to reach out to the community!
 4. [**Whirlpool**](https://github.com/RoninDojo/RoninDojo/wiki/Whirlpool#how-to-start-whirlpool)
 
 ### Extras
-- [**Manjaro-ARM Detailed Walkthrough**](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed)
+- [**Manjaro-ARM Detailed Walkthrough**](https://github.com/RoninDojo/RoninDojo/wiki/Detailed-Manjaro-Installation)
 - [**Commonly Used CLI Commands**](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands)
 - [**Existing Dojo IBD Transfer**](https://github.com/RoninDojo/RoninDojo/wiki/Existing-Dojo-IBD-Transfer) 
 - [**Troubleshooting & FAQ**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) 
