@@ -19,5 +19,12 @@ Complete the following steps:
 
   1. Install git ```sudo pacman -S git```.
   2. Pull RoninDojo repository ```git clone https://github.com/RoninDojo/RoninDojo.git```.
-  3. Copy & Paste to launch the User Interface (UI) ```  ~/RoninDojo/ronin  ```.
-  4. Continue to [Dojo](https://github.com/RoninDojo/RoninDojo/wiki/Dojo) install.
+  3. Copy & Paste to launch the User Interface (UI) ```  ~/RoninDojo/ronin  ```. 
+
+----------------------------------------------------------------------------------------------------------
+
+Continue on to [Dojo](https://github.com/RoninDojo/RoninDojo/wiki/Dojo) install.
+
+Check out the [Troubleshooting & FAQ](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) for more info.
+
+Need help? Join the [RoninDojo Chatroom](https://t.me/RoninDojoUI).
