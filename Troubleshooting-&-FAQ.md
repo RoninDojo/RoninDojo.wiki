@@ -144,7 +144,7 @@ Sometimes you can need to delete or format a hard drive for some operations. The
 
 The following ```dd``` command can overwrite the whole disk with zeros, and is considerably faster than generating gigabytes of random data.
 
-```dd if=/dev/zero of=/dev/sda1 bs=512 count=1````
+```dd if=/dev/zero of=/dev/sda1 bs=512 count=1```
 
 If you prefer to further complicate the recovering process, you can write over the entire drive with random data using the following command. This command will take much longer than the overwrite using zeros above.
 
