@@ -7,8 +7,8 @@ Some quick steps to get started:
 
   1. Flash Manjaro-ARM Minimal onto your SD card, if unsure see [here](https://github.com/RoninDojo/RoninDojo/wiki/Manjaro-ARM-Detailed).
   2. Insert SD card and power up device.
-  3. SSH into device ```root@192.168.X.XXX``` (look up your IP by logging into your router admin panel).
-  4. Complete initial install process. Windows10 users can see this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) for help.
+  3. SSH into device ```root@192.168.X.XXX``` (look up your IP by logging into your router admin panel). Windows10 users can see this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) for help.
+  4. Complete initial install process. 
   5. Copy & Paste the following command to upgrade system ```sudo pacman -Syu```.
   6. Reboot ```sudo reboot```.
 
