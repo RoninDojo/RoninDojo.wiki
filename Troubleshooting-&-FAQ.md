@@ -17,60 +17,48 @@
 - [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
 
+## How To Access RoninDojo Menu
+
+After setting up the system, you will be able to type `ronin` into the terminal at any time to enter the menu.
+
+## Additional Dojo Issues
+
+These issues are not typical for Ronin users as this is all done via scripts, but very common with manual Dojo installs. 
+
+1. After the first run of `dojo.sh install` the MySQL configs **should not** be modified. This can result in permission issues & the only solution(if you can't remember  original password) is to completely remove and reinstall Dojo. 
+- A sign that this has happened is getting a "Bad Request" when checking the Api & pushtx tabs in the Dojo maintenance tool. 
+
+2. You need to know what are the different types of `.config` files for Dojo to know which one needs to be modified to make changes. 
+- `.conf` is the config file your Dojo is working off of
+- `.conf.tpl` is the temporary config file that's in Dojo that gets used to setup the initial install. 
+- `.conf.save` is the config that is stored after an update to Dojo has been done to make a copy of the previous settings, just in case! 
+
+3. With Dojo installed to use an external `bitcoind` you can run into network issues. Usual causes are:
+-  A firewall blocking a port used by `bitcoind`
+- An incorrect configuration (in `bitcoin.conf` or in `docker-nodejs.conf`)
+- Running into difficulty to determine the correct IP addresses to be used in `bitcoin.conf`
+
 ## Using Dojo Menu
 
-### Start Dojo
-A Start Dojo command can be issued from the Dojo Menu.
+### Dojo Error Logs
 
-[Youtube Tutorial](https://www.youtube.com/watch?v=AkTj9h7IuDY)
+Checking the error logs is the first step in troubleshooting your Dojo! The RoninDojo Menu has the option to show the error logs from within Menus.
 
-Once Dojo is set up and installed, it will autostart when your device is powered on.
+**Note:** Within the RoninDojo Menu, some error logs will return you menu immediately if there are **not** any errors.
 
-### Stop Dojo
-A Stop Dojo command can be issued from the Dojo Menu.
+You can also pull them via command line. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. 
 
-[Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
+Please don't be afraid to reach out to the community with your issues! 
 
-Make sure Dojo is stopped before your device turns off or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo Menu to turn off or restart your device.
+[Ronin Chatroom](https://t.me/RoninDojoUI)
 
-### Dojo Maintenance Tool Onion Address
-[Youtube Tutiorial](https://www.youtube.com/watch?v=yonxT8ptchY)
+[Dojo Chatroom](https://t.me/samourai_dojo)
 
-This will display your Dojo Maintenance Tool onion address that you can paste in a Tor browser.
-   
-   - If you wish to access the Maintenance Tool, copy and paste the v3 onion address into a Tor Browser: 
-
-       - add ```/admin``` to the end off the .onion address
-
-       - Then enter your ```Node Admin Password``` to gain access 
-
-### Upgrade Dojo
-
-An upgrade to Dojo can be done from the Dojo Menu.
-
-Here is a [video](https://www.youtube.com/watch?v=t_u_wP2RmNk&t=2s) for those that prefer it.
-
-Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
-
-### Dojo Uninstall
-
-A Dojo Uninstall can be done from the Dojo Menu.
-
-Here is a [video](https://www.youtube.com/watch?v=ywFyqokd8lk&list=PLdBz58WJ1FtvQmOvmg6kTu8FBeW8RMxY_&index=6) for those that prefer it.
-
-## Upgrade Ronin
-
-An upgrade to Ronin can be done from the System Menu.
-
-Here is a [video](https://www.youtube.com/watch?v=NqNW1IW2lM8) for those that prefer it.
-
-Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
-
-## Dojo Installation Issues 
+### Dojo Installation Issues 
 
 A common issue that causes a crash of the Dojo container is attempting to install multiple programs at once. It's **highly** suggested to only run `Setup System & Install Dependencies` & `Install Dojo` then you must wait for IBD to finish(~48-72hrs) before proceeding to `Install Whirlpool` & `Install Electrs`.
 
-## Dojo Log Examples
+### Dojo Log Examples
 
 If your new to CL you might be thinking what the hell am I looking at or looking for?! Let's have a look at what your looking for, below is examples of logs showing everything is running smoothly:
 
@@ -129,46 +117,67 @@ This will display the transactions pushed from your wallet & their amount in BTC
 
 This will show blocks mined.
 
-## Using Error Logs
+### Dojo Maintenance Tool Onion Address
+[Youtube Tutiorial](https://www.youtube.com/watch?v=yonxT8ptchY)
 
-Checking the error logs is the first step in troubleshooting your Dojo! The RoninDojo Menu has the option to show the error logs from within Menus.
+This will display your Dojo Maintenance Tool onion address that you can paste in a Tor browser.
+   
+   - If you wish to access the Maintenance Tool, copy and paste the v3 onion address into a Tor Browser: 
 
-**Note:** Within the RoninDojo Menu, some error logs will return you menu immediately if there are **not** any errors.
+       - add ```/admin``` to the end off the .onion address
 
-You can also pull them via command line. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. 
+       - Then enter your ```Node Admin Password``` to gain access 
 
-Please don't be afraid to reach out to the community with your issues! 
+### Start Dojo
+A Start Dojo command can be issued from the Dojo Menu.
 
-[Ronin Chatroom](https://t.me/RoninDojoUI)
+[Youtube Tutorial](https://www.youtube.com/watch?v=AkTj9h7IuDY)
 
-[Dojo Chatroom](https://t.me/samourai_dojo)
+Once Dojo is set up and installed, it will autostart when your device is powered on.
 
-## Additional Dojo Issues
+### Stop Dojo
+A Stop Dojo command can be issued from the Dojo Menu.
 
-These issues are not typical for Ronin users as this is all done via scripts, but very common with manual Dojo installs. 
+[Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
 
-1. After the first run of `dojo.sh install` the MySQL configs **should not** be modified. This can result in permission issues & the only solution(if you can't remember  original password) is to completely remove and reinstall Dojo. 
-- A sign that this has happened is getting a "Bad Request" when checking the Api & pushtx tabs in the Dojo maintenance tool. 
+Make sure Dojo is stopped before your device turns off or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo Menu to turn off or restart your device.
 
-2. You need to know what are the different types of `.config` files for Dojo to know which one needs to be modified to make changes. 
-- `.conf` is the config file your Dojo is working off of
-- `.conf.tpl` is the temporary config file that's in Dojo that gets used to setup the initial install. 
-- `.conf.save` is the config that is stored after an update to Dojo has been done to make a copy of the previous settings, just in case! 
+### Dojo Uninstall
 
-3. With Dojo installed to use an external `bitcoind` you can run into network issues. Usual causes are:
--  A firewall blocking a port used by `bitcoind`
-- An incorrect configuration (in `bitcoin.conf` or in `docker-nodejs.conf`)
-- Running into difficulty to determine the correct IP addresses to be used in `bitcoin.conf`
+A Dojo Uninstall can be done from the Dojo Menu.
 
-## How To Access RoninDojo Menu
+Here is a [video](https://www.youtube.com/watch?v=ywFyqokd8lk&list=PLdBz58WJ1FtvQmOvmg6kTu8FBeW8RMxY_&index=6) for those that prefer it.
 
-After setting up the system, you will be able to type `ronin` into the terminal at any time to enter the menu.
+### Upgrade Dojo
 
-## Wrong Whirlpool Pairing Key
+An upgrade to Dojo can be done from the Dojo Menu.
 
-"I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
+Here is a [video](https://www.youtube.com/watch?v=t_u_wP2RmNk&t=2s) for those that prefer it.
 
-Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key.
+Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
+
+## Moving RoninDojo
+Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more.
+
+## Task Manager
+
+Go to the System Menu and then click Task Manager.
+
+Here is a [video](https://www.youtube.com/watch?v=SstEFRSaAhs) of the Task Manager.
+
+## Upgrade Ronin
+
+An upgrade to Ronin can be done from the System Menu.
+
+Here is a [video](https://www.youtube.com/watch?v=NqNW1IW2lM8) for those that prefer it.
+
+Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
+
+## SSH Remote Login 
+Here is a [video example](https://www.youtube.com/watch?v=nZr17sLp5Ks&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=6&t=0s) of using SSH to login remotely. This will work from most Terminals.
+
+## Using Windows10 With RoninDojo
+Take a look at this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) to see how a Windows10 user can utilize the Windows Linux Subsystem for SSH Login, Balena Etcher to flash OS to SD card, GPG4WIN to verify an authentic copy of Manjaro ARM Minimal, and more.
 
 ## Wipe Drive
 
@@ -182,17 +191,7 @@ If you prefer to further complicate the recovering process, you can write over t
 
 ```dd if=/dev/urandom of=/dev/sda1 bs=4096```
 
-## Using Windows10 With RoninDojo
-Take a look at this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) to see how a Windows10 user can utilize the Windows Linux Subsystem for SSH Login, Balena Etcher to flash OS to SD card, GPG4WIN to verify an authentic copy of Manjaro ARM Minimal, and more.
+## Wrong Whirlpool Pairing Key
+"I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
 
-## SSH Remote Login 
-Here is a [video example](https://www.youtube.com/watch?v=nZr17sLp5Ks&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=6&t=0s) of using SSH to login remotely. This will work from most Terminals.
-
-## Moving RoninDojo
-Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more.
-
-## Task Manager
-
-Go to the System Menu and then click Task Manager.
-
-Here is a [video](https://www.youtube.com/watch?v=SstEFRSaAhs) of the Task Manager.
+Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key.
