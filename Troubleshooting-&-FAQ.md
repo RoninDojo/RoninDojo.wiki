@@ -1,5 +1,7 @@
 # Table of Contents
 - [**Using Dojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
+- [**Upgrade Ronin**(https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-ronin)
+- [**Upgrade Dojo**(https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
 - [**Using Windows10 with RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-windows10-with-ronindojo)
 - [**Using SSH Remote Login**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#ssh-remote-login)
 - [**Dojo Start/Stop**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
@@ -37,6 +39,22 @@ This will display your Dojo Maintenance Tool onion address that you can paste in
        - add ```/admin``` to the end off the .onion address
 
        - Then enter your ```Node Admin Password``` to gain access 
+
+## Upgrade Ronin
+
+An upgrade to Ronin can be done from the System Menu.
+
+Here is a [video](https://www.youtube.com/watch?v=NqNW1IW2lM8) for those that prefer it.
+
+Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
+
+## Upgrade Dojo
+
+An upgrade to Dojo can be done from the Dojo Menu.
+
+Here is a [video](https://www.youtube.com/watch?v=t_u_wP2RmNk&t=2s) for those that prefer it.
+
+Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
 
 ## Dojo Installation Issues 
 
