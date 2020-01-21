@@ -1,5 +1,7 @@
 # Welcome to the RoninDojo Wiki
 
+RoninDojo is an Installation Assistant and UI for Samourai Wallet's Dojo. We use the Manjaro ARM Minimal operating system on Raspberry Pi4 or Odroid N2.
+
 Please do not hesitate to reach out to the community!
 
 # Table of Contents
