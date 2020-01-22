@@ -192,7 +192,7 @@ Always upgrade Ronin prior to upgrading Dojo. This is important because each new
 
 ## SSH Remote Login
 
-SSH into your RoninDojo device from any computer on your network. Simply open terminal, type in ```ssh` with a space after, type in the username, an @ symbol, and follow with the local IP of your RoninDojo device. 
+SSH into your RoninDojo device from any computer on your network. Simply open terminal, type in ```ssh``` with a space after, type in the username, an @ symbol, and follow with the local IP of your RoninDojo device. 
 
 An example is ```ssh username@192.168.1.12``` (look up your IP by logging into your router admin panel). 
 
