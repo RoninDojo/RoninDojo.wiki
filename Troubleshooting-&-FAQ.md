@@ -177,8 +177,15 @@ Here is a [video](https://www.youtube.com/watch?v=NqNW1IW2lM8) for those that pr
 
 Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
 
-## SSH Remote Login 
+## SSH Remote Login
+
+SSH into your RoninDojo device from any computer on your network. Simply open terminal, type in ```ssh` with a space after, type in the username, an @ symbol, and follow with the local IP of your RoninDojo device. 
+
+An example is ```ssh username@192.168.1.12``` (look up your IP by logging into your router admin panel). 
+
 Here is a [video example](https://www.youtube.com/watch?v=nZr17sLp5Ks&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=6&t=0s) of using SSH to login remotely. This will work from most Terminals.
+
+Windows10 users can see this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) for help.
 
 ## Using Windows10 With RoninDojo
 Take a look at this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug) to see how a Windows10 user can utilize the Windows Linux Subsystem for SSH Login, Balena Etcher to flash OS to SD card, GPG4WIN to verify an authentic copy of Manjaro ARM Minimal, and more.
