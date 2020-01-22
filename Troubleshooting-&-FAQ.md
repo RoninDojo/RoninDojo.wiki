@@ -9,6 +9,7 @@
 - [**Dojo Uninstall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-uninstall)
 - [**Firewall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#firewall)
 - [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronin-dojo)
+- [**Operating System**]()
 - [**Task Manager**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#task-manager)
 - [**Upgrade Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
 - [**Upgrade Manjaro**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-manjaro)
@@ -16,6 +17,8 @@
 - [**Using Dojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
 - [**Using SSH Remote Login**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#ssh-remote-login)
 - [**Using Windows10 with RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-windows10-with-ronindojo)
+- [**Verifying Manjaro**]()
+- [**Verifying Ronin**]()
 - [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
 
@@ -176,6 +179,16 @@ If you would like to add add a specific IP address instead of an IP address rang
 ### Moving Ronin Dojo
 
 Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more.
+
+## Operating System
+
+We use Manjaro ARM Minimal OS for RoninDojo. 
+
+Check out the [Manjaro ARM Forums(https://forum.manjaro.org/c/manjaro-arm) and please consider donating to keep great projects like this alive!
+
+### Verifying Manjaro
+
+See [here](https://www.youtube.com/watch?v=bIfVwZU9eWQ&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=2) for videos on using GPG to verify your copy of Manjaro is authentic. There are other good videos in that playlist including flashing the OS to an SD card, how to setup Manjaro, and more.
 
 ## Task Manager
 
