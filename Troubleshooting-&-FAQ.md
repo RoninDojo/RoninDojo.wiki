@@ -42,9 +42,9 @@ These issues are not typical for Ronin users as this is all done via scripts, bu
 
 ### Dojo Error Logs
 
-Checking the error logs is the first step in troubleshooting your Dojo! The RoninDojo Menu has the option to show the error logs from within Menus.
+Checking the error logs is the first step in troubleshooting your Dojo! You can view errors anytime by going to the the Dojo menu, selecting to view the logs, and then select ```Troubleshooting Logs```.
 
-**Note:** Within the RoninDojo Menu, some error logs will return you menu immediately if there are **not** any errors.
+**Note:** Within the RoninDojo menu, some error logs will return you menu immediately if there are **not** any errors.
 
 You can also pull them via command line. Check [here](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands) to see how it can be done via CL. 
 
@@ -144,7 +144,7 @@ A Stop Dojo command can be issued from the Dojo Menu.
 
 [Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
 
-Make sure Dojo is stopped before your device turns off or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo Menu to turn off or restart your device.
+Make sure Dojo is stopped before your device turns off or your data could be corrupted. Dojo will be stopped first if you use the RoninDojo menu to turn off or restart your device.
 
 ### Dojo Uninstall
 
