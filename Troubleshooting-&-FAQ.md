@@ -202,7 +202,7 @@ Get SHA1 hash:
 
 Now compare to the latest commit on Github. 
 
-For example, I got the output ```d89b9e4f33d4913ead963a6890d0665328af7a5e```, which matches the latest commit on the master branch (at the time of writing this).
+For example, I got the output ```d89b9e4f33d4913ead963a6890d0665328af7a5e```, which matches the [latest commit](https://github.com/RoninDojo/RoninDojo/commit/d89b9e4f33d4913ead963a6890d0665328af7a5e) on the master branch (at the time of writing this).
 
 ## Task Manager
 
