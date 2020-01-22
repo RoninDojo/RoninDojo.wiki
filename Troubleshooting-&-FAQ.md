@@ -60,7 +60,11 @@ A common issue that causes a crash of the Dojo container is attempting to instal
 
 ### Dojo Log Examples
 
-If your new to CL you might be thinking what the hell am I looking at or looking for?! Let's have a look at what your looking for, below is examples of logs showing everything is running smoothly:
+The Dojo Logs and can be found from within the Dojo menu. Press ```Ctrl+C``` to exit from viewing logs anytime.
+
+If you are new to the command line, you might be thinking "What the hell am I looking at or looking for?!" 
+
+Below are examples of logs showing everything is running smoothly:
 
 ### bitcoind
 
