@@ -122,6 +122,9 @@ This will display the transactions pushed from your wallet & their amount in BTC
 This will show blocks mined.
 
 ### Dojo Maintenance Tool Onion Address
+
+The Tor (browser) address for the Dojo Maintenance Tool can be obtained at anytime, by going to the Dojo Menu, and selecting ```Tor Hidden Service Address```.
+
 [Youtube Tutiorial](https://www.youtube.com/watch?v=yonxT8ptchY)
 
 This will display your Dojo Maintenance Tool onion address that you can paste in a Tor browser.
