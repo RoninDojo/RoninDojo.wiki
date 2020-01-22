@@ -186,9 +186,23 @@ We use Manjaro ARM Minimal OS for RoninDojo.
 
 Check out the [Manjaro ARM Forums(https://forum.manjaro.org/c/manjaro-arm) and please consider donating to keep great projects like this alive!
 
-### Verifying Manjaro
+## Verifying Manjaro
 
 See [here](https://www.youtube.com/watch?v=bIfVwZU9eWQ&list=PLdBz58WJ1Ftt4xhDtAzsQu6qz_YwJ8yug&index=2) for videos on using GPG to verify your copy of Manjaro is authentic. There are other good videos in that playlist including flashing the OS to an SD card, how to setup Manjaro, and more.
+
+## Verifying Ronin
+
+Verify you have an authentic or current copy of Ronin using the following commands.
+
+Enter the RoninDojo directory:
+```cd ~/RoninDojo/```
+
+Get SHA1 hash:
+```git rev-parse HEAD```
+
+Now compare to the latest commit on Github. 
+
+For example, I got the output ```d89b9e4f33d4913ead963a6890d0665328af7a5e```, which matches the latest commit on the master branch (at the time of writing this).
 
 ## Task Manager
 
