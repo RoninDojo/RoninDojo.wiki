@@ -7,8 +7,8 @@
 - [**Dojo Maintenance Tool**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-maintenance-tool-onion-address)
 - [**Dojo Start/Stop**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#start-dojo)
 - [**Dojo Uninstall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-uninstall)
-- [**Firewall**]()
-- [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronindojo)
+- [**Firewall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#firewall)
+- [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronin-dojo)
 - [**Task Manager**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#task-manager)
 - [**Upgrade Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
 - [**Upgrade Ronin**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-ronin)
@@ -164,7 +164,7 @@ Here is a [video](https://www.youtube.com/watch?v=t_u_wP2RmNk&t=2s) for those th
 
 Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
 
-## UFW - Firewall
+## Firewall
 
 The Firewall menu can be accessed anytime from the main RoninDojo menu.
 
