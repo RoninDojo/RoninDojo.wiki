@@ -7,6 +7,7 @@
 - [**Dojo Maintenance Tool**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-maintenance-tool-onion-address)
 - [**Dojo Start/Stop**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#start-dojo)
 - [**Dojo Uninstall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-uninstall)
+- [**Firewall**]()
 - [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronindojo)
 - [**Task Manager**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#task-manager)
 - [**Upgrade Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
@@ -83,7 +84,6 @@ This shows the blocks mined. Take a look at this [Example Video](https://www.you
 `This connection closed normally without authentication` can be disregard as this is normal. Take a look at this [Example Video](https://www.youtube.com/watch?v=o5PYKHB170c&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg&index=3) if you like.
 
 ### tor
-
 <img src="https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Tor%20logs.jpg" width="500" height="500" />
 
 Tor has been 100% bootstrapped and ready to go, `Have tried resolving  or connecting to address '[scrubbed]' at 3 different places. Giving up.` is totally normal and just means tor is looking for a connection. Take a look at this [Example Video](https://www.youtube.com/watch?v=yonxT8ptchY&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg&index=2) if you like.
@@ -108,7 +108,6 @@ From Dojo documentation:
 This will show your Dojo processing active mempool transactions & validating blocks mined. Take a look at this [Example Video](https://www.youtube.com/watch?v=nQ6RnABuiSk&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg) if you like.
 
 ### pushtx
-
 From Dojo documentation:
 
 > A simple server that relays transactions from the wallet to the full node.
@@ -136,6 +135,7 @@ This will display your Dojo Maintenance Tool onion address that you can paste in
        - Then enter your ```Node Admin Password``` to gain access 
 
 ### Start Dojo
+
 A Start Dojo command can be issued from the Dojo Menu.
 
 [Youtube Tutorial](https://www.youtube.com/watch?v=AkTj9h7IuDY)
@@ -143,6 +143,7 @@ A Start Dojo command can be issued from the Dojo Menu.
 Once Dojo is set up and installed, it will autostart when your device is powered on.
 
 ### Stop Dojo
+
 A Stop Dojo command can be issued from the Dojo Menu.
 
 [Youtube Tutorial](https://www.youtube.com/watch?v=RbaxW4YpQLo)
@@ -163,12 +164,21 @@ Here is a [video](https://www.youtube.com/watch?v=t_u_wP2RmNk&t=2s) for those th
 
 Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
 
-## Moving RoninDojo
+## UFW - Firewall
+
+The Firewall menu can be accessed anytime from the main RoninDojo menu.
+
+Please take note that during the system setup of RoninDojo, your device's local IP address range is added the the Firewall's "Allow" list for SSH Port 22. That means any device on your local network has SSH access to your RoninDojo. 
+
+If you would like to add add a specific IP address instead of an IP address range, delete rules, etc. please visit the Firewall menu.
+
+### Moving Ronin Dojo
+
 Are you on the move? Time to change locations or networks? Take a look at this [playlist](https://www.youtube.com/watch?v=n-lLo9eGtjY&list=PLdBz58WJ1Ftvn4GRBrH52t9A8jDcJ6l8k&index=2) for more info on adding a new SSH IP Range, deletion of a specific rule, checking Firewall status, and more.
 
 ## Task Manager
 
-Go to the System Menu and then click Task Manager.
+Go to the System menu and then click ```Task Manager```.
 
 Here is a [video](https://www.youtube.com/watch?v=SstEFRSaAhs) of the Task Manager.
 
@@ -206,6 +216,7 @@ If you prefer to further complicate the recovering process, you can write over t
 ```dd if=/dev/urandom of=/dev/sda1 bs=4096```
 
 ## Wrong Whirlpool Pairing Key
+
 "I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
 
 Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key.
