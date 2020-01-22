@@ -11,6 +11,7 @@
 - [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronin-dojo)
 - [**Task Manager**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#task-manager)
 - [**Upgrade Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
+- [**Upgrade Manjaro**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-manjaro)
 - [**Upgrade Ronin**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-ronin)
 - [**Using Dojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#using-dojo-menu)
 - [**Using SSH Remote Login**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#ssh-remote-login)
@@ -158,11 +159,11 @@ Here is a [video](https://www.youtube.com/watch?v=ywFyqokd8lk&list=PLdBz58WJ1Ftv
 
 ### Upgrade Dojo
 
+Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
+
 An upgrade to Dojo can be done from the Dojo Menu.
 
 Here is a [video](https://www.youtube.com/watch?v=t_u_wP2RmNk&t=2s) for those that prefer it.
-
-Always upgrade Ronin prior to upgrading Dojo. This is important because each new release of Dojo may have some changes that need to address. All upgrades will be announced on Social Media, Telegram, etc.
 
 ## Firewall
 
@@ -182,9 +183,15 @@ Go to the System menu and then click ```Task Manager```.
 
 Here is a [video](https://www.youtube.com/watch?v=SstEFRSaAhs) of the Task Manager.
 
+## Upgrade Manjaro
+
+An upgrade to Manjaro can be done from the System menu.
+
+Here is a [video](https://www.youtube.com/watch?v=VFJ5CtqUPMQ) for those that prefer it.
+
 ## Upgrade Ronin
 
-An upgrade to Ronin can be done from the System Menu.
+An upgrade to Ronin  can be done from the System menu.
 
 Here is a [video](https://www.youtube.com/watch?v=NqNW1IW2lM8) for those that prefer it.
 
