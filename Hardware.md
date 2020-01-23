@@ -92,7 +92,7 @@ Need a general idea of build quality and price? Which Tier suits you wants and n
 
 * kuman for Raspberry LCD Display, 3.5 Inch-$18.98 [Amazon Affiliate Link](https://amzn.to/2PhmBYy)
 
-* Cryptocloak Samourai Dojo Shell-[$60+](https://thecryptocloak.com/product/samourai/)
+* Cryptocloak Samourai Dojo Shell-[$60+](https://www.cryptocloaks.com/?s=Samourai)
 
 ### Tier 4
 **Geekworm Dojo-$319.55**
