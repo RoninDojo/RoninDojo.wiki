@@ -23,7 +23,7 @@ A model with 4gb RAM is required to run all of the features of the Ronin Dojo st
   </a>
 </p>
 
-* Pi4 Cryptocloak Samourai Dojo Shell-[$60+](https://thecryptocloak.com/product/samourai/)
+* Pi4 Cryptocloak Samourai Dojo Shell-[$60+](https://www.cryptocloaks.com/?s=Samourai)
 
   * *Max drive size (140mm x 100mm x 52mm/5.5inch x 4inch x 2.1inch)*
 
