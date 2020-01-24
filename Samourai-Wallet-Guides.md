@@ -1,5 +1,5 @@
 ### [Getting Started](https://github.com/Samourai-Wallet/samourai-wallet-android/blob/develop/Guides/Getting%20Started.md)
-- Get Aquinted with Bitcoin
+- Get Acquainted with Bitcoin
 - Starting your Wallet
 - Importing Wallet from another App
 - Receiving Bitcoin
