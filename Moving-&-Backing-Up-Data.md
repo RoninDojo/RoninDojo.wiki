@@ -1,7 +1,7 @@
 # Table of Contents
-1. [**Using RoninDojo with a Secondary Backup Drive**]()
-2. [**WinSCP Copy Data from Windows10 to RoninDojo**]()
-3. [**Existing Dojo IBD Transfer**]()
+1. [**Using RoninDojo with a Secondary Backup Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Moving-&-Backing-Up-Data#using-ronindojo-with-a-secondary-backup-drive)
+2. [**WinSCP Copy Data from Windows10 to RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Moving-&-Backing-Up-Data#winscp-copy-data-from-windows10-to-ronindojo)
+3. [**Existing Dojo IBD Transfer**](https://github.com/RoninDojo/RoninDojo/wiki/Moving-&-Backing-Up-Data#existing-dojo-ibd-transfer)
 
 ## Using RoninDojo with a Secondary Backup Drive
 See this [playlist](https://www.youtube.com/watch?v=DgDooPSAPSQ&list=PLdBz58WJ1FttVOkY4fXOUvWqDXHn8QBQ-&index=2&t=0s).
