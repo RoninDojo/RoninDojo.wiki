@@ -1,6 +1,7 @@
 # Table of Contents
 - [**Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
+- [**Backup Data**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#backup-data)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-error-logs)
 - [**Dojo Installation Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-installation-issues)
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
@@ -42,6 +43,10 @@ These issues are not typical for Ronin users as this is all done via scripts, bu
 -  A firewall blocking a port used by `bitcoind`
 - An incorrect configuration (in `bitcoin.conf` or in `docker-nodejs.conf`)
 - Running into difficulty to determine the correct IP addresses to be used in `bitcoin.conf`
+
+## Backup Data
+
+Please see [here](https://github.com/RoninDojo/RoninDojo/wiki/Moving-&-Backing-Up-Data).
 
 ## Using Dojo Menu
 
