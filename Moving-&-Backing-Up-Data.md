@@ -19,11 +19,11 @@ Or check out some videos individually. Please read all video descriptions.
 [Mounting an Existing Backup Drive](https://www.youtube.com/watch?v=DgDooPSAPSQ)
 
 ## WinSCP Copy Data from Windows10 to RoninDojo
+See this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftvz3Z8z-dV02tuxyHKyzffU).
+
 Want to download a copy of the blockchain on that speedy Windows10 video game computer and transfer to your RoninDojo on the same local network?
 
 It is not too difficult, see the playlist below!
-
-See this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftvz3Z8z-dV02tuxyHKyzffU).
 
 This will reduce a RoninDojo setup time from about 3 days to around half a day. This is because the blockchain takes such a long time to download when starting fresh without a backup copy.
 
