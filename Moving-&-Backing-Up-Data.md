@@ -29,8 +29,6 @@ This will reduce a RoninDojo setup time from about 3 days to around half a day. 
 
 ## Existing Dojo IBD Transfer
 
-### Moving Chainstate 
-
 Their's a few reasons why you might want to move the chainstate from your Dojo. You want a copy somewhere else as a backup, your creating another Dojo or your Dojo might be borked :( 
 
 Below is a guide to move the chainstate to a different location on your drive so you can uninstall & reinstall Dojo to fix errors that might persist. By doing this you save considerable time not having to IBD all over again! 
