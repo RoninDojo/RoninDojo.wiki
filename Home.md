@@ -13,7 +13,7 @@ Please do not hesitate to reach out to the community!
 ### Extras
 - [**Manjaro-ARM Detailed Walkthrough**](https://github.com/RoninDojo/RoninDojo/wiki/Detailed-Manjaro-Installation)
 - [**Commonly Used CLI Commands**](https://github.com/RoninDojo/RoninDojo/wiki/Common-CLI-Commands)
-- [**Existing Dojo IBD Transfer**](https://github.com/RoninDojo/RoninDojo/wiki/Existing-Dojo-IBD-Transfer) 
+- [**Moving & Backing Up Blockchain Data**](https://github.com/RoninDojo/RoninDojo/wiki/Moving-&-Backing-Up-Blockchain-Data) 
 - [**Troubleshooting & FAQ**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ) 
 - [**Samourai Wallet Guides**](https://github.com/RoninDojo/RoninDojo/wiki/Samourai-Wallet-Guides)
 
