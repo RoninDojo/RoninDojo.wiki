@@ -13,7 +13,7 @@ Some quick steps to get started:
   6. Reboot ```sudo reboot```.
 
 ### Updating Manjaro and pulling RoninDojo Repository
-[Youtube Tutorial](https://www.youtube.com/watch?v=5RZMWVJcSxY)
+[Youtube Tutorial](https://www.youtube.com/watch?v=yTE5F0shdzA)
 
 Complete the following steps:
 
