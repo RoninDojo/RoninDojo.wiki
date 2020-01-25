@@ -1,4 +1,23 @@
-# Moving Chainstate 
+# Table of Contents
+1. [**Using RoninDojo with a Secondary Backup Drive**]()
+2. [**WinSCP Copy Data from Windows10 to RoninDojo**]()
+3. [**Existing Dojo IBD Transfer**]()
+
+## Using RoninDojo with a Secondary Backup Drive
+See this [playlist](https://www.youtube.com/watch?v=DgDooPSAPSQ&list=PLdBz58WJ1FttVOkY4fXOUvWqDXHn8QBQ-&index=2&t=0s).
+
+Or check out some video individually. Please read video descriptions.
+
+[Format, Mount, and Start a New Backup Drive](https://www.youtube.com/watch?v=p0G-9f8VFVs)
+
+[Mounting an Existing Backup Drive](https://www.youtube.com/watch?v=DgDooPSAPSQ)
+
+## WinSCP Copy Data from Windows10 to RoninDojo
+See this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftvz3Z8z-dV02tuxyHKyzffU).
+
+## Existing Dojo IBD Transfer
+
+### Moving Chainstate 
 
 Their's a few reasons why you might want to move the chainstate from your Dojo. You want a copy somewhere else as a backup, your creating another Dojo or your Dojo might be borked :( 
 
