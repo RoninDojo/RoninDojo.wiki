@@ -6,14 +6,26 @@
 ## Using RoninDojo with a Secondary Backup Drive
 See this [playlist](https://www.youtube.com/watch?v=DgDooPSAPSQ&list=PLdBz58WJ1FttVOkY4fXOUvWqDXHn8QBQ-&index=2&t=0s).
 
-Or check out some video individually. Please read video descriptions.
+Follow this playlist and you will be able to use a secondary SSD or HDD to store a copy of the blockchain data from your RoninDojo. 
+
+This has a very big advantage. If RoninDojo ever has a massive failure, having this data on hand will reduce your setup time when starting fresh. 
+
+If done right, you could reduce setup time from about 2 days to just a couple of hours. This is because the blockchain takes such a long time to download when starting fresh without a backup copy.
+
+Or check out some videos individually. Please read all video descriptions.
 
 [Format, Mount, and Start a New Backup Drive](https://www.youtube.com/watch?v=p0G-9f8VFVs)
 
 [Mounting an Existing Backup Drive](https://www.youtube.com/watch?v=DgDooPSAPSQ)
 
 ## WinSCP Copy Data from Windows10 to RoninDojo
+Want to download a copy of the blockchain on that speedy Windows10 video game computer and transfer to your RoninDojo on the same local network?
+
+It is not too difficult, see the playlist below!
+
 See this [playlist](https://www.youtube.com/playlist?list=PLdBz58WJ1Ftvz3Z8z-dV02tuxyHKyzffU).
+
+This will reduce a RoninDojo setup time from about 3 days to around half a day. This is because the blockchain takes such a long time to download when starting fresh without a backup copy.
 
 ## Existing Dojo IBD Transfer
 
