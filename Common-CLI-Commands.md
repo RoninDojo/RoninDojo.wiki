@@ -6,9 +6,13 @@ Shutdown device: `sudo shutdown`
 
 Reboot device: `sudo reboot`
 
+Change directory: `cd`
+
 Go back: `CTRL+C`
 
-Show the files/directories for a user: `ls`
+Show the files/directories: `ls`
+
+Show the long list for files/directories, includes hidden: `ls -la`
 
 **Docker:**
 
