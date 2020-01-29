@@ -10,7 +10,7 @@
 - [**Dojo Uninstall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-uninstall)
 - [**Firewall**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#firewall)
 - [**Moving RoninDojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#moving-ronin-dojo)
-- [**Operating System**]()
+- [**Operating System**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#operating-system)
 - [**Task Manager**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#task-manager)
 - [**Upgrade Dojo**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-dojo)
 - [**Upgrade Manjaro**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#upgrade-manjaro)
