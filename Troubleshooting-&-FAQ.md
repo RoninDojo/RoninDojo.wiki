@@ -2,6 +2,7 @@
 - [**Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
 - [**Backup Data**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#backup-data)
+- [**Check & Change Permissions**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#Checking-&-Changing-Permissions-for-Dojo-Docker-Containers)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-error-logs)
 - [**Dojo Installation Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-installation-issues)
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
@@ -22,7 +23,6 @@
 - [**Verifying Ronin**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#verifying-ronin)
 - [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
-- [**Checking & Changing Permissions for Dojo Docker Containers**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#Checking-&-Changing-Permissions-for-Dojo-Docker-Containers)
 
 ## How To Access RoninDojo Menu
 
