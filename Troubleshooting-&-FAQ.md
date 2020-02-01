@@ -22,6 +22,7 @@
 - [**Verifying Ronin**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#verifying-ronin)
 - [**Wipe Drive**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wipe-drive)
 - [**Wrong Whirlpool Pairing Key**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#wrong-whirlpool-pairing-key)
+- [**Checking & Changing Permissions for Dojo Docker Containers**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#Checking-&-Changing-Permissions-for-Dojo-Docker-Containers)
 
 ## How To Access RoninDojo Menu
 
@@ -78,7 +79,7 @@ Below are examples of logs showing everything is running smoothly:
 
 ### bitcoind
 
-<img src="https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Bitcoind%20logs.jpg" width="500" height="500" />
+<img src="https://github.com/Crazyk031/Images/blob/master/Bitcoind%20logs.jpg" width="500" height="500" />
 
 This shows the blocks mined. Take a look at this [Example Video](https://www.youtube.com/watch?v=S5FxDXfJzms&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg&index=4) if you like.
 
@@ -88,12 +89,12 @@ This shows the blocks mined. Take a look at this [Example Video](https://www.you
 
 ### db 
 
-<img src="https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/DB%20logs.jpg" width="500" height="700" />
+<img src="https://github.com/Crazyk031/Images/blob/master/DB%20logs.jpg" width="500" height="700" />
 
 `This connection closed normally without authentication` can be disregard as this is normal. Take a look at this [Example Video](https://www.youtube.com/watch?v=o5PYKHB170c&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg&index=3) if you like.
 
 ### tor
-<img src="https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Tor%20logs.jpg" width="500" height="500" />
+<img src="https://github.com/Crazyk031/Images/blob/master/Tor%20logs.jpg" width="500" height="500" />
 
 Tor has been 100% bootstrapped and ready to go, `Have tried resolving  or connecting to address '[scrubbed]' at 3 different places. Giving up.` is totally normal and just means tor is looking for a connection. Take a look at this [Example Video](https://www.youtube.com/watch?v=yonxT8ptchY&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg&index=2) if you like.
 
@@ -111,7 +112,7 @@ From Dojo documentation:
 
 > Tracker (/tracker): process listening to the bitcoind node and indexing transactions of interest.
 
-<img src="https://github.com/Crazyk031/RoninDojo/blob/Images/RoninDojo%20Images/Tracker%20logs.jpg" width="500" height="500" />
+<img src="https://github.com/Crazyk031/Images/blob/master/Tracker%20logs.jpg" width="500" height="500" />
 
 
 This will show your Dojo processing active mempool transactions & validating blocks mined. Take a look at this [Example Video](https://www.youtube.com/watch?v=nQ6RnABuiSk&list=PLdBz58WJ1FtvAQk2TaFo_3-Xn5lZJqPNg) if you like.
@@ -258,4 +259,222 @@ If you prefer to further complicate the recovering process, you can write over t
 
 "I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
 
-Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key.
+Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key
+
+## Checking & Changing Permissions for Dojo Docker Containers 
+
+If you have a docker container that isn't launching successfully, first step should be check the container permissions
+
+If you have a sudden power loss of your RoninDojo, its not unusual for these permissions to get corrupted back to root
+
+## Changing Permissions
+
+To change the permissions you use
+
+`sudo chown xxxx:xxxx /mnt/usb/docker/volumes/my-dojo_data-"Container"/_data`
+
+Replace the `xxxx` with the permission you want 
+
+Replace `"Container"` with the container you want.
+
+You can reference the check permission commands to find correct container name
+
+To change bitcoind permissions to `1105:1108`
+Example:
+
+`sudo chown 1105:1108 /mnt/usb/docker/volumes/my-dojo_data-bitcoin/_data`
+
+## Checking Permissions
+
+### bitcoind
+
+Check bitcoind directory permissions:
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-bitcoind/`
+
+Example:
+
+```
+Total 12
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 .
+4 drwx------ 9 root root 4096 Jan 26 22:01 ..
+4 drwxr-xr-x 5 1105 1108 4096 Jan 31 19:47 _data
+```
+
+Check bitcoind directory individual permissions:
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-bitcoind/_data/`
+
+Example:
+
+```
+total 16624
+    4 drwxr-xr-x 5 1105 1108     4096 Jan 31 19:47 .
+    4 drwxr-xr-x 3 root root     4096 Dec 21 23:14 ..
+    4 -rw------- 1 1105 1108       37 Jan 30 15:17 banlist.dat
+    4 -rw------- 1 1105 1108        3 Jan 28 20:15 bitcoind.pid
+  132 drwx------ 3 1105 1108   131072 Jan 31 08:04 blocks
+  132 drwx------ 2 1105 1108   131072 Jan 31 05:34 chainstate
+10588 -rw------- 1 1105 1108 10838553 Jan 31 19:40 debug.log
+  244 -rw------- 1 1105 1108   247985 Jan 19 14:07 fee_estimates.dat
+    4 drwx------ 3 1105 1108     4096 Dec 21 23:29 indexes
+    0 -rw------- 1 1105 1108        0 Dec 21 23:29 .lock
+ 1392 -rw------- 1 1105 1108  1424966 Jan 19 14:07 mempool.dat
+ 4116 -rw------- 1 1105 1108  4214646 Jan 31 19:47 peers.dat
+```
+
+### tor
+
+Check tor directory permissions:
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-tor/`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 .
+4 drwx------ 9 root root 4096 Jan 26 22:01 ..
+4 drwxr-x--- 8 1104 1107 4096 Jan 28 20:15 _data
+```
+
+Check tor directory individual permissions:
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-tor/_data`
+
+Example:
+
+```
+total 32
+4 drwxr-x--- 8 1104 1107 4096 Jan 28 20:15 .
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 ..
+4 drwxr-x--- 2 1104 1107 4096 Jan 28 20:15 hsv2bitcoind
+4 drwx------ 2 1104 1107 4096 Jan 28 20:15 hsv2dojo
+4 drwx------ 3 1104 1107 4096 Jan 28 20:15 hsv3dojo
+4 drwx------ 3 1104 1107 4096 Jan 18 14:16 hsv3electrs
+4 drwxr-x--- 3 1104 1107 4096 Jan 28 20:15 hsv3explorer
+4 drwxr-x--- 3 1104 1107 4096 Jan 31 19:57 .tor
+```
+
+### nodejs
+
+Check nodejs directory permissions:
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-nodejs/`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 .
+4 drwx------ 9 root root 4096 Jan 26 22:01 ..
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:29 _data
+```
+
+Check nodejs directory individual permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-nodejs/_data`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root      root      4096 Dec 21 23:29 .
+4 drwxr-xr-x 3 root      root      4096 Dec 21 23:14 ..
+4 drwxr-xr-x 2 "user" "user" 4096 Dec 21 23:29 logs
+```
+
+### nginx
+
+Check nginx directory permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-nginx`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 .
+4 drwx------ 9 root root 4096 Jan 26 22:01 ..
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:29 _data
+```
+
+Check nginx individual directory permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-nginx/_data`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:29 .
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 ..
+4 drwxr-xr-x 2  100  101 4096 Dec 21 23:29 logs
+```
+
+### explorer
+
+Check explorer directory permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-explorer`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root root 4096 Jan 18 13:54 .
+4 drwx------ 9 root root 4096 Jan 26 22:01 ..
+4 drwxr-xr-x 2 root root 4096 Jan 18 14:16 _data
+```
+
+Check explorer individual directory permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-explorer/_data`
+
+Example:
+
+```
+total 32
+ 4 drwxr-xr-x 2 root      root       4096 Jan 18 14:16 .
+ 4 drwxr-xr-x 3 root      root       4096 Jan 18 13:54 ..
+ 0 -rw-r--r-- 1 "user" "user" 0 Jan 28 20:15 explorer-error.log
+24 -rw-r--r-- 1 "user" "user" 20945 Jan 28 20:24 explorer-output.log
+```
+
+### mysql/db
+
+Check mysql/db directory permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-mysql`
+
+Example:
+
+```
+total 12
+4 drwxr-xr-x 3 root root 4096 Dec 21 23:14 .
+4 drwx------ 9 root root 4096 Jan 26 22:01 ..
+4 drwxr-xr-x 5  999 root 4096 Jan 28 20:15 _data
+```
+
+Check mysql/db individual directory permissions: 
+
+`sudo ls -lsa /mnt/usb/docker/volumes/my-dojo_data-mysql/_data`
+
+Example:
+
+```
+total 122968
+    4 drwxr-xr-x 5  999 root     4096 Jan 28 20:15 .
+    4 drwxr-xr-x 3 root root     4096 Dec 21 23:14 ..
+   32 -rw-rw---- 1  999 adm     32768 Jan 28 20:15 aria_log.00000001
+    4 -rw-rw---- 1  999 adm        52 Jan 28 20:15 aria_log_control
+   32 -rw-rw---- 1  999 adm     31577 Jan 28 20:15 ib_buffer_pool
+12288 -rw-rw---- 1  999 adm  12582912 Feb  1 07:18 ibdata1
+49152 -rw-rw---- 1  999 adm  50331648 Feb  1 07:18 ib_logfile0
+49152 -rw-rw---- 1  999 adm  50331648 Feb  1 07:18 ib_logfile1
+12288 -rw-rw---- 1  999 adm  12582912 Jan 28 20:15 ibtmp1
+    0 -rw-rw---- 1  999 adm         0 Dec 21 23:29 multi-master.info
+    4 drwx------ 2  999 adm      4096 Dec 21 23:29 mysql
+    4 drwx------ 2  999 adm      4096 Dec 21 23:29 performance_schema
+    4 drwx------ 2  999 adm      4096 Dec 21 23:29 samourai@002dmain
+```
