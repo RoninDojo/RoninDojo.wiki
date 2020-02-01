@@ -2,7 +2,7 @@
 - [**Access RoninDojo Menu**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#how-to-access-ronindojo-menu)
 - [**Additional Dojo Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#additional-dojo-issues)
 - [**Backup Data**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#backup-data)
-- [**Checking & Changing Permissions**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#Checking-&-Changing-Permissions)
+- [**Checking/Changing Permissions**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#Checking/Changing-Permissions)
 - [**Dojo Error Logs**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-error-logs)
 - [**Dojo Installation Issues**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-installation-issues)
 - [**Dojo Logs & Examples**](https://github.com/RoninDojo/RoninDojo/wiki/Troubleshooting-&-FAQ#dojo-log-examples)
@@ -261,7 +261,7 @@ If you prefer to further complicate the recovering process, you can write over t
 
 Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key
 
-## Checking & Changing Permissions
+## Checking/Changing Permissions
 
 If you have a docker container that isn't launching successfully, first step should be check the container permissions
 
