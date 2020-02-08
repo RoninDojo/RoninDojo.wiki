@@ -264,7 +264,7 @@ Make sure that you are in the home directory.
 
 ```cd ~```
 
-Then enter the whirlpool directory.
+Then change to the whirlpool directory.
 
 ```cd whirlpool```
 
