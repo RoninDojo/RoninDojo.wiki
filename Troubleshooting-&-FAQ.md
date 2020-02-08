@@ -260,7 +260,15 @@ If you prefer to further complicate the recovering process, you can write over t
 
 "I think I entered the wrong Whirlpool Pairing Key during install. How do I change this afterwards?"
 
-Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct key
+Make sure that you are in the home directory.
+
+```cd ~```
+
+Then enter the whirlpool directory.
+
+```cd whirlpool```
+
+Run this command ```java -jar whirlpool.jar --init --tor``` and copy over the correct Pairing Key from your Samourai Wallet. The Pairing Key can be found under Settings -> Transactions -> Pair to Whirlpool GUI.
 
 ## Changing Permissions
 
