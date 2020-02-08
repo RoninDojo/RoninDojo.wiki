@@ -285,7 +285,7 @@ You can reference the check permission commands to find correct container name
 To change bitcoind permissions to `1105:1108`
 Example:
 
-`sudo chown 1105:1108 /mnt/usb/docker/volumes/my-dojo_data-bitcoin/_data`
+`sudo chown 1105:1108 /mnt/usb/docker/volumes/my-dojo_data-bitcoind/_data`
 
 ## Checking Permissions
 
